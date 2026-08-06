@@ -14,12 +14,13 @@ This project contains four automated UI tests for the Steam Store website. The t
 ## Project Structure
 
 Steam_tests/
-|
-|- test_steam.py
-|- README.md
+- test_steam.py
+- README.md
+- .gitignore
+- LICENSE
+
 
 ## Tests
-
 
 ### Test 1 - Hover Store Menu
 
