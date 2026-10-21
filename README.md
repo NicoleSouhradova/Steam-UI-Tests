@@ -1,6 +1,6 @@
 # Steam Playwright Tests
 
-This project contains four automated UI tests for the Steam Store website. The tests are written in Python using Playwright and pytest and were developed in Visual Studio Code.
+This project contains five automated UI tests for the Steam Store website. The tests are written in Python using Playwright and pytest and were developed in Visual Studio Code.
 
 
 ## Technologies
@@ -38,6 +38,10 @@ Verifies that the user can change the website's default language from English to
 
 Verifies that the cookie banner disappears after accepting cookies.
 
+### Test 5 - QR Code Refresh
+
+Verifies that the login QR code automatically refreshes and changes its source after a specific time limit.
+
 
 ## How To Run The Project
 1. Install Visual Studio Code from code.visualstudio.com (or use another code editor).
@@ -62,4 +66,4 @@ Verifies that the cookie banner disappears after accepting cookies.
 
 ## Expected Results
 
-All four tests should pass successfully.
+All five tests should pass successfully.

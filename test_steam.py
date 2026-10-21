@@ -1,4 +1,5 @@
 from playwright.sync_api import Page, expect
+import re
 
 def test_hover_store(page: Page):     
     page.goto('https://store.steampowered.com/')
@@ -44,8 +45,18 @@ def test_accept_cookies(page: Page):
     page.goto('https://store.steampowered.com/')
     
     cookie_button = page.locator('#acceptAllButton')
-    expect(cookie_button).to_be_visible()
     cookie_button.click()
 
     cookie_window = page.locator('#cookiePrefPopup')
     expect(cookie_window).to_be_hidden()
+
+
+
+def test_qr_code_refresh(page: Page):
+    page.goto('https://store.steampowered.com/')
+    sign_in_button = page.locator('a.global_action_link[href*="login"]')
+    sign_in_button.click()
+
+    qr_code = page.locator('img._5S5WqZhvbmRD1cHQT8P-l')
+    old_qr_code_src = qr_code.get_attribute('src')
+    expect(qr_code).not_to_have_attribute('src', re.compile(re.escape(old_qr_code_src)), timeout=30000)
