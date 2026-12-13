@@ -15,12 +15,12 @@ This project contains five automated UI tests for the Steam Store website. The t
 ## Project Structure
 
 Steam_tests/
+- .gitignore
+- LICENSE
+- README.md
 - conftest.py
 - requirements.txt
 - test_steam.py
-- README.md
-- .gitignore
-- LICENSE
 
 
 ## Project Files
